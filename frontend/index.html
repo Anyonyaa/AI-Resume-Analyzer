@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>AI Resume Analyzer</h1>
+
+        <p class="subtitle">
+            Upload your resume and compare it with a job description.
+        </p>
+
+        <section class="card">
+
+            <label for="resume">Upload Resume (PDF/DOCX)</label>
+
+            <input type="file" id="resume" accept=".pdf,.docx">
+
+            <label for="jobDescription">Job Description</label>
+
+            <textarea id="jobDescription" placeholder="Paste the job description here..."></textarea>
+
+            <button type="button" id="analyzeBtn">
+                Analyze Resume
+            </button>
+
+            <p id="status"></p>
+
+        </section>
+
+        <section id="results">
+
+            <h2>Analysis Result</h2>
+
+            <div class="result-box">
+                <h3>ATS Score</h3>
+                <div id="score">--</div>
+            </div>
+
+            <div class="result-box">
+                <h3>Skills Found</h3>
+                <ul id="skillsList"></ul>
+            </div>
+
+            <div class="result-box">
+                <h3>Suggestions</h3>
+                <ul id="suggestionsList"></ul>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
